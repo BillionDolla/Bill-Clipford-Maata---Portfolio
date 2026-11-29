@@ -4,7 +4,7 @@ import { ArrowLeft, ArrowUpRight } from "lucide-react";
 import PrintButton from "./print-button";
 
 export const metadata: Metadata = {
-  title: "Resume — Bill Clipford A. Maata",
+  title: "Resume | Bill Clipford A. Maata",
   description:
     "Resume for Bill Clipford A. Maata, a full stack web developer in Tubigon, Bohol.",
 };
@@ -31,7 +31,7 @@ const projects = [
   {
     name: "Sports Tournament Management System",
     description:
-      "A web-based system for managing sports tournaments, teams, schedules, and competition information.",
+      "A web based system for managing sports tournaments, teams, schedules, and competition information.",
     technologies: "Laravel, PHP, MySQL, JavaScript",
   },
   {
@@ -117,8 +117,8 @@ export default function ResumePage() {
       <section className="resume-section">
         <h2>DEVELOPMENT LEARNING</h2>
         <div className="resume-experience-heading">
-          <h3>Self-directed and academic learning</h3>
-          <span>2023–2026</span>
+          <h3>Self directed and academic learning</h3>
+          <span>2023 to 2026</span>
         </div>
         <p>
           Learning through personal, academic, and practice projects, including

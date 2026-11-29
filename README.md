@@ -16,6 +16,10 @@ bun dev
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
+## Contact form email setup
+
+The contact form sends messages through [Resend](https://resend.com). Copy `.env.example` to `.env.local`, add your Resend API key, and set `CONTACT_FROM_EMAIL` to a sender address on a domain verified with Resend. Add the same environment variables in the Vercel project settings before deploying. Messages are delivered to `maatabillclipford@gmail.com`, and replies go to the sender.
+
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
