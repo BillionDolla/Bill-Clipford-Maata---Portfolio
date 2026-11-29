@@ -115,15 +115,16 @@ export default function ResumePage() {
       </section>
 
       <section className="resume-section">
-        <h2>PROJECT-BASED EXPERIENCE</h2>
+        <h2>DEVELOPMENT LEARNING</h2>
         <div className="resume-experience-heading">
-          <h3>Independent, project-based development</h3>
+          <h3>Self-directed and academic learning</h3>
           <span>2023–2026</span>
         </div>
         <p>
-          Hands-on development experience across web and application projects,
-          including frontend interfaces, backend functionality, and database
-          integration. Project-based experience; not formal employment.
+          Learning through personal, academic, and practice projects, including
+          frontend layouts, application features, database concepts, testing,
+          and iteration. This period reflects learning and project practice,
+          not professional employment.
         </p>
       </section>
 

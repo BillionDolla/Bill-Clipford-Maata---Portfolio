@@ -285,8 +285,6 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 .resume-downloads { display: flex; flex-wrap: wrap; gap: 8px; }
 .resume-link { display: inline-flex; align-items: center; gap: 8px; padding: 8px 11px; border: 1px solid #8e9d7d; color: #35432d; font: 11px Arial, sans-serif; transition: color .2s ease, background .2s ease; }
 .resume-link:hover { color: #f2f4e8; background: #394832; }
-.resume-text-link { color: #35432d; font-size: 12px; text-decoration: underline; text-underline-offset: 3px; }
-.resume-text-link:hover { color: #192313; }
 .cv-placeholder small { font-family: Arial, sans-serif; letter-spacing: 0; color: #59664d; font-size: 11px; }
 .cv-placeholder code { font: 10px "Courier New", monospace; }
 .contact-form { margin-top: 21px; }

@@ -2,7 +2,6 @@
 
 import { type FormEvent, type ReactNode, useState } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
-import Link from "next/link";
 import {
   ArrowDown,
   ArrowDownRight,
@@ -257,15 +256,15 @@ export default function Portfolio() {
           <Reveal className="about-body" delay={0.1}><p>I enjoy working on websites, applications, and interface design — figuring out how the pieces fit together and exploring different technologies to bring ideas to life.</p><p>My project-based experience spans frontend interfaces, backend functionality, and database integration. I like learning by making, testing an idea, and refining it until it feels useful.</p><p>Outside the code, I’m drawn to creative digital design and the small details that make a product feel considered.</p></Reveal>
         </div>
         <Reveal className="timeline" delay={0.08}>
-          <div className="timeline-head"><span className="eyebrow">A FEW YEARS OF MAKING THINGS</span><span>LEARNING AS I GO ↘</span></div>
+          <div className="timeline-head"><span className="eyebrow">LEARNING TIMELINE</span><span>2023–2026 ONLY ↘</span></div>
           <div className="timeline-track">
-            {[["2021", "Curiosity takes shape", "Academic beginnings and first steps into technology."], ["2022", "Learning the foundations", "Exploring web basics, interface ideas, and how software works."], ["2023", "Building through projects", "Project-based development experience begins."], ["2024", "Connecting the pieces", "More hands-on work across interfaces, data, and application logic."], ["2025", "Trying new approaches", "Continuing to build, test, and explore creative web experiences."], ["2026", "Still in progress", "Growing through independent and project-based practice."]].map(([year, title, detail], index) => (
-              <div className="timeline-item" key={year}><span className={index === 5 ? "timeline-dot timeline-dot--active" : "timeline-dot"} /><small>{year}</small><strong>{title}</strong><p>{detail}</p></div>
+            {[["2023", "Learning through projects", "Learning development through hands-on project practice."], ["2024", "Building skills through practice", "Continuing to learn about interfaces, data, and application logic."], ["2025", "Exploring new approaches", "Learning by building, testing, and refining ideas."], ["2026", "Still learning", "Continuing to explore technologies and practice through projects."]].map(([year, title, detail], index) => (
+              <div className="timeline-item" key={year}><span className={index === 3 ? "timeline-dot timeline-dot--active" : "timeline-dot"} /><small>{year}</small><strong>{title}</strong><p>{detail}</p></div>
             ))}
           </div>
-          <p className="timeline-note">A learning timeline, not employment history. My development experience is project-based.</p>
+          <p className="timeline-note">A learning timeline, not employment history. 2023–2026 reflects learning and project practice.</p>
         </Reveal>
-        <Reveal className="education-strip"><span className="eyebrow">EDUCATION</span><p><strong>BSIT Graduate</strong><span>Mater Dei College</span></p><p><strong>Tubigon, Bohol</strong><span>Philippines · Work from home</span></p><p><strong>2023–2026</strong><span>Project-based development experience</span></p></Reveal>
+        <Reveal className="education-strip"><span className="eyebrow">EDUCATION</span><p><strong>BSIT Graduate</strong><span>Mater Dei College</span></p><p><strong>Tubigon, Bohol</strong><span>Philippines · Work from home</span></p><p><strong>2023–2026</strong><span>Learning and project practice</span></p></Reveal>
       </section>
 
       <section className="section skills-section">
@@ -327,7 +326,7 @@ export default function Portfolio() {
         <div className="contact-wrap section-wrap">
           <Reveal className="contact-heading"><span className="eyebrow">06 / YOUR TURN</span><h2>HAVE SOMETHING<br /><i>IN MIND?</i></h2><p>I’m always interested in exploring new ideas, creative projects, and opportunities to build something useful.</p></Reveal>
           <div className="contact-grid">
-            <Reveal className="contact-details"><span className="eyebrow">FIND ME AROUND THE WEB</span><p className="contact-location">TUBIGON, BOHOL<br /><span>PHILIPPINES · WORK FROM HOME</span></p><div className="social-links"><a href={githubUrl} target="_blank" rel="noreferrer"><ArrowUpRight size={17} /> GitHub <small>BILLIONDOLLA</small></a><a href={linkedInUrl} target="_blank" rel="noreferrer"><ArrowUpRight size={17} /> LinkedIn <small>BILL CLIPFORD MAATA</small></a></div><div className="contact-email"><small>EMAIL</small><a href={`mailto:${contactEmail}`}>{contactEmail}</a></div><div className="cv-placeholder"><span>CV / RESUME</span><div className="resume-downloads"><a className="resume-link" href={resumePdfUrl} download>DOWNLOAD PDF <ArrowUpRight size={15} /></a><a className="resume-link" href={resumeDriveUrl} target="_blank" rel="noreferrer">OPEN GOOGLE DRIVE <ArrowUpRight size={15} /></a></div><Link className="resume-text-link" href="/resume">VIEW ONLINE RESUME</Link></div></Reveal>
+            <Reveal className="contact-details"><span className="eyebrow">FIND ME AROUND THE WEB</span><p className="contact-location">TUBIGON, BOHOL<br /><span>PHILIPPINES · WORK FROM HOME</span></p><div className="social-links"><a href={githubUrl} target="_blank" rel="noreferrer"><ArrowUpRight size={17} /> GitHub <small>BILLIONDOLLA</small></a><a href={linkedInUrl} target="_blank" rel="noreferrer"><ArrowUpRight size={17} /> LinkedIn <small>BILL CLIPFORD MAATA</small></a></div><div className="contact-email"><small>EMAIL</small><a href={`mailto:${contactEmail}`}>{contactEmail}</a></div><div className="cv-placeholder"><span>CV / RESUME</span><div className="resume-downloads"><a className="resume-link" href={resumePdfUrl} download>DOWNLOAD PDF <ArrowUpRight size={15} /></a><a className="resume-link" href={resumeDriveUrl} target="_blank" rel="noreferrer">OPEN GOOGLE DRIVE <ArrowUpRight size={15} /></a></div></div></Reveal>
             <Reveal className="contact-form-wrap" delay={0.1}><span className="eyebrow">SEND A NOTE</span><form className="contact-form" onSubmit={handleContactSubmit}><label htmlFor="contact-name">YOUR NAME<input id="contact-name" name="name" autoComplete="name" placeholder="How should I address you?" required /></label><label htmlFor="contact-email">YOUR EMAIL<input id="contact-email" name="email" type="email" autoComplete="email" placeholder="you@example.com" required /></label><label htmlFor="contact-message">A LITTLE ABOUT IT<textarea id="contact-message" name="message" rows={3} placeholder="What are you thinking?" required /></label><button className="button button--primary form-submit" type="submit">OPEN EMAIL DRAFT <ArrowUpRight size={17} /></button>{formMessage && <p className="form-message" role="status">{formMessage}</p>}<p className="form-disclaimer">Submitting opens your email app with a draft. You can review it and send it there.</p></form></Reveal>
           </div>
           <div className="contact-bottom"><span>THANKS FOR STOPPING BY.</span><a href="#top">BACK TO TOP <ArrowUpRight size={14} /></a></div>
