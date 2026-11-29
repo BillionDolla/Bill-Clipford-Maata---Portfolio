@@ -267,7 +267,7 @@ export default function Portfolio() {
           </div>
           <p className="timeline-note">A learning timeline, not employment history. 2023 to 2026 reflects learning and project practice.</p>
         </Reveal>
-        <Reveal className="education-strip"><span className="eyebrow">EDUCATION</span><p><strong>BSIT Graduate</strong><span>Mater Dei College</span></p><p><strong>Tubigon, Bohol</strong><span>Philippines · Work from home</span></p><p><strong>2023 to 2026</strong><span>Learning and project practice</span></p></Reveal>
+        <Reveal className="education-strip"><span className="eyebrow">EDUCATION</span><p><strong>Bachelor of Science in Information Technology Graduate</strong><span>Mater Dei College</span></p><p><strong>Tubigon, Bohol</strong><span>Philippines · Work from home</span></p><p><strong>2023 to 2026</strong><span>Learning and project practice</span></p></Reveal>
       </section>
 
       <section className="section skills-section">

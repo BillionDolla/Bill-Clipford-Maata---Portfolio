@@ -156,7 +156,7 @@ export default function ResumePage() {
       <section className="resume-section resume-education">
         <h2>EDUCATION</h2>
         <div>
-          <h3>BSIT Graduate</h3>
+          <h3>Bachelor of Science in Information Technology Graduate</h3>
           <p>Mater Dei College</p>
         </div>
       </section>
